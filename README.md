@@ -1,0 +1,2 @@
+# Weather_Web
+Features:: Current Weather:: Displays temperature and weather conditions for a requested city. Clean UI:: Simple, responsive layout implemented in index.html and style.css. Vanilla JS:: App logic lives in app.js, no frameworks required. Easy to Extend:: Designed so you can add forecasts, geolocation, or improved styling quickly. Tech Stack:: Languages:: HTML, CSS, JavaScript Files:: index.html, style.css, app.js API:: Uses a public weather API (replace or configure your API key in app.js).
